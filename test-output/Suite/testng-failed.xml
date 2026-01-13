@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]">
+  <listeners>
+    <listener class-name="com.hackathon.listeners.ExtentTestListener"/>
+  </listeners>
+  <test thread-count="5" name="Test(failed)">
+    <classes>
+      <class name="com.hackathon.api.WorkflowApprovalAPITest">
+        <methods>
+          <include name="adminCanApproveWorkflow"/>
+          <include name="invalidWorkflowIdShouldReturn404"/>
+          <include name="managerCanRejectWorkflow"/>
+          <include name="viewerCannotRejectWorkflow"/>
+          <include name="reviewerCannotApproveWorkflow"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- com.hackathon.api.WorkflowApprovalAPITest -->
+      <class name="com.hackathon.api.ErrorHandlingAPITest">
+        <methods>
+          <include name="setup"/>
+          <include name="createWorkflowWithMalformedJson_shouldReturn400"/>
+          <include name="viewerTryingToCreateWorkflow_shouldReturn403"/>
+        </methods>
+      </class> <!-- com.hackathon.api.ErrorHandlingAPITest -->
+      <class name="com.hackathon.api.WorkflowAPITest">
+        <methods>
+          <include name="createWorkflow_withXSSPayload_shouldBeSanitizedOrRejected"/>
+          <include name="createWorkflowWithMissingFields_shouldReturn400"/>
+          <include name="reviewerCannotApproveWithoutPermission"/>
+          <include name="setup"/>
+          <include name="viewerCannotCreateWorkflow_shouldReturn403"/>
+          <include name="createWorkflow_withInvalidToken_shouldReturn401"/>
+          <include name="createWorkflow_withMalformedPayload_shouldReturn400"/>
+          <include name="callInvalidEndpoint_shouldReturn404"/>
+          <include name="getWorkflows_withoutAuthHeader_shouldReturn401"/>
+        </methods>
+      </class> <!-- com.hackathon.api.WorkflowAPITest -->
+      <class name="com.hackathon.api.AuthAPITest">
+        <methods>
+          <include name="setup"/>
+          <include name="getWorkflows_withoutAuthHeader_shouldReturn401"/>
+          <include name="createWorkflow_withInvalidToken_shouldReturn401"/>
+          <include name="callInvalidEndpoint_shouldReturn404"/>
+          <include name="loginWithInvalidCredentials_shouldReturn401"/>
+          <include name="createWorkflow_withMalformedPayload_shouldReturn400"/>
+        </methods>
+      </class> <!-- com.hackathon.api.AuthAPITest -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->

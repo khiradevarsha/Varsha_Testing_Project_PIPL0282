@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite>
+<suite name="Suite">
+<listeners>
+  <listener class-name="com.hackathon.listeners.ExtentTestListener"/>
+</listeners>
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="com.hackathon.ui.AdminDashboardTest"/>
+      <class name="com.hackathon.ui.ManagerDashboardTest"/>
+      <class name="com.hackathon.ui.ManagerWorkflowTest"/>
+      <class name="com.hackathon.ui.ReportsTest"/>
+      <class name="com.hackathon.ui.AdminUserTest"/>
+      <class name="com.hackathon.ui.AdminWorkflowTest"/>
+      <class name="com.hackathon.ui.ReviewerWorkflowTest"/>
+      <class name="com.hackathon.ui.LoginTest"/>
+      <class name="com.hackathon.ui.ReviewerDashboardTest"/>
+      <class name="com.hackathon.api.AuthAPITest"/>
+      <class name="com.hackathon.api.WorkflowAPITest"/>
+      <class name="com.hackathon.api.WorkflowApprovalAPITest"/>
+      <class name="com.hackathon.ui.BaseTest"/>
+      <class name="com.hackathon.ui.ViewerWorkflowTest"/>
+      <class name="com.hackathon.api.ErrorHandlingAPITest"/>
+      <class name="com.hackathon.ui.ViewerDashboardTest"/>
+      <class name="com.hackathon.ui.SettingsTest"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
+

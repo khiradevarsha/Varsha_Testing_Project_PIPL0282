@@ -1,0 +1,2063 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite, 20 failed tests</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-Suite" class="navigator-link">
+              <span class="suite-name border-failed">Suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-Suite" class="navigator-link ">
+                    <span>C:\Automation_File\Myworkplace\SeleniumWebdriver\Hackathon2\testng.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-Suite" class="navigator-link ">
+                    <span class="test-stats">1 test</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-Suite" class="navigator-link ">
+                    <span>3 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-Suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-Suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-Suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-Suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">49 methods, 20 failed,   29 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-Suite" class="hide-methods failed suite-Suite"> (hide)</a> <!-- hide-methods failed suite-Suite -->
+                      <a href="#" panel-name="suite-Suite" class="show-methods failed suite-Suite"> (show)</a> <!-- show-methods failed suite-Suite -->
+                    </span>
+                    <div class="method-list-content failed suite-Suite">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="com.hackathon.api.WorkflowApprovalAPITest" class="method navigator-link" hash-for-method="adminCanApproveWorkflow">adminCanApproveWorkflow</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="com.hackathon.api.WorkflowAPITest" class="method navigator-link" hash-for-method="callInvalidEndpoint_shouldReturn404">callInvalidEndpoint_shouldReturn404</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="com.hackathon.api.AuthAPITest" class="method navigator-link" hash-for-method="callInvalidEndpoint_shouldReturn404">callInvalidEndpoint_shouldReturn404</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="com.hackathon.api.ErrorHandlingAPITest" class="method navigator-link" hash-for-method="createWorkflowWithMalformedJson_shouldReturn400">createWorkflowWithMalformedJson_shouldReturn400</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="com.hackathon.api.WorkflowAPITest" class="method navigator-link" hash-for-method="createWorkflowWithMissingFields_shouldReturn400">createWorkflowWithMissingFields_shouldReturn400</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="com.hackathon.api.WorkflowAPITest" class="method navigator-link" hash-for-method="createWorkflow_withInvalidToken_shouldReturn401">createWorkflow_withInvalidToken_shouldReturn401</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="com.hackathon.api.AuthAPITest" class="method navigator-link" hash-for-method="createWorkflow_withInvalidToken_shouldReturn401">createWorkflow_withInvalidToken_shouldReturn401</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="com.hackathon.api.AuthAPITest" class="method navigator-link" hash-for-method="createWorkflow_withMalformedPayload_shouldReturn400">createWorkflow_withMalformedPayload_shouldReturn400</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="com.hackathon.api.WorkflowAPITest" class="method navigator-link" hash-for-method="createWorkflow_withMalformedPayload_shouldReturn400">createWorkflow_withMalformedPayload_shouldReturn400</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="com.hackathon.api.WorkflowAPITest" class="method navigator-link" hash-for-method="createWorkflow_withXSSPayload_shouldBeSanitizedOrRejected">createWorkflow_withXSSPayload_shouldBeSanitizedOrRejected</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="com.hackathon.api.WorkflowAPITest" class="method navigator-link" hash-for-method="getWorkflows_withoutAuthHeader_shouldReturn401">getWorkflows_withoutAuthHeader_shouldReturn401</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="com.hackathon.api.AuthAPITest" class="method navigator-link" hash-for-method="getWorkflows_withoutAuthHeader_shouldReturn401">getWorkflows_withoutAuthHeader_shouldReturn401</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="com.hackathon.api.WorkflowApprovalAPITest" class="method navigator-link" hash-for-method="invalidWorkflowIdShouldReturn404">invalidWorkflowIdShouldReturn404</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="com.hackathon.api.AuthAPITest" class="method navigator-link" hash-for-method="loginWithInvalidCredentials_shouldReturn401">loginWithInvalidCredentials_shouldReturn401</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="com.hackathon.api.WorkflowApprovalAPITest" class="method navigator-link" hash-for-method="managerCanRejectWorkflow">managerCanRejectWorkflow</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="com.hackathon.api.WorkflowAPITest" class="method navigator-link" hash-for-method="reviewerCannotApproveWithoutPermission">reviewerCannotApproveWithoutPermission</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="com.hackathon.api.WorkflowApprovalAPITest" class="method navigator-link" hash-for-method="reviewerCannotApproveWorkflow">reviewerCannotApproveWorkflow</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="com.hackathon.api.WorkflowAPITest" class="method navigator-link" hash-for-method="viewerCannotCreateWorkflow_shouldReturn403">viewerCannotCreateWorkflow_shouldReturn403</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="com.hackathon.api.WorkflowApprovalAPITest" class="method navigator-link" hash-for-method="viewerCannotRejectWorkflow">viewerCannotRejectWorkflow</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="com.hackathon.api.ErrorHandlingAPITest" class="method navigator-link" hash-for-method="viewerTryingToCreateWorkflow_shouldReturn403">viewerTryingToCreateWorkflow_shouldReturn403</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-Suite -->
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-Suite" class="hide-methods passed suite-Suite"> (hide)</a> <!-- hide-methods passed suite-Suite -->
+                      <a href="#" panel-name="suite-Suite" class="show-methods passed suite-Suite"> (show)</a> <!-- show-methods passed suite-Suite -->
+                    </span>
+                    <div class="method-list-content passed suite-Suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="com.hackathon.ui.AdminWorkflowTest" class="method navigator-link" hash-for-method="adminCanCreateAndViewWorkflow">adminCanCreateAndViewWorkflow</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="com.hackathon.ui.AdminUserTest" class="method navigator-link" hash-for-method="adminCanCreateEditAndDeleteUser">adminCanCreateEditAndDeleteUser</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="com.hackathon.api.WorkflowAPITest" class="method navigator-link" hash-for-method="adminCanCreateWorkflow">adminCanCreateWorkflow</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="com.hackathon.ui.ReportsTest" class="method navigator-link" hash-for-method="adminCanExportUsersAndWorkflows">adminCanExportUsersAndWorkflows</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="com.hackathon.ui.SettingsTest" class="method navigator-link" hash-for-method="adminCanToggleThemeAndNotifications">adminCanToggleThemeAndNotifications</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="com.hackathon.ui.SettingsTest" class="method navigator-link" hash-for-method="adminCanUpdatePassword">adminCanUpdatePassword</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="com.hackathon.ui.AdminDashboardTest" class="method navigator-link" hash-for-method="adminShouldSeeAllTabs">adminShouldSeeAllTabs</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="com.hackathon.api.WorkflowAPITest" class="method navigator-link" hash-for-method="createWorkflow_withSQLInjection_shouldReturn400OrSanitize">createWorkflow_withSQLInjection_shouldReturn400OrSanitize</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="com.hackathon.api.WorkflowAPITest" class="method navigator-link" hash-for-method="createWorkflowsFromJson_shouldReturn200">createWorkflowsFromJson_shouldReturn200</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="com.hackathon.ui.LoginTest" class="method navigator-link" hash-for-method="loginAsAdmin_shouldRedirectToDashboard">loginAsAdmin_shouldRedirectToDashboard</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="com.hackathon.api.AuthAPITest" class="method navigator-link" hash-for-method="loginWithInvalidPassword_shouldReturn401">loginWithInvalidPassword_shouldReturn401</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="com.hackathon.api.AuthAPITest" class="method navigator-link" hash-for-method="loginWithMissingCredentials_shouldReturn400">loginWithMissingCredentials_shouldReturn400</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="com.hackathon.api.AuthAPITest" class="method navigator-link" hash-for-method="loginWithMissingFields_shouldReturn400">loginWithMissingFields_shouldReturn400</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="com.hackathon.api.AuthAPITest" class="method navigator-link" hash-for-method="loginWithValidCredentials_shouldReturnToken(viewer@example.com, viewer123)">loginWithValidCredentials_shouldReturnToken(viewer@example.com, viewer123)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="com.hackathon.api.AuthAPITest" class="method navigator-link" hash-for-method="loginWithValidCredentials_shouldReturnToken(reviewer@example.com, reviewer123)">loginWithValidCredentials_shouldReturnToken(reviewer@example.com, reviewer123)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="com.hackathon.api.AuthAPITest" class="method navigator-link" hash-for-method="loginWithValidCredentials_shouldReturnToken(manager@example.com, manager123)">loginWithValidCredentials_shouldReturnToken(manager@example.com, manager123)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="com.hackathon.api.AuthAPITest" class="method navigator-link" hash-for-method="loginWithValidCredentials_shouldReturnToken(admin@example.com, admin123)">loginWithValidCredentials_shouldReturnToken(admin@example.com, admin123)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="com.hackathon.ui.ManagerWorkflowTest" class="method navigator-link" hash-for-method="managerCanCreateAndViewWorkflow">managerCanCreateAndViewWorkflow</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="com.hackathon.ui.ReportsTest" class="method navigator-link" hash-for-method="managerCanExportUsersAndWorkflows">managerCanExportUsersAndWorkflows</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="com.hackathon.ui.ManagerDashboardTest" class="method navigator-link" hash-for-method="managerShouldSeeLimitedTabs">managerShouldSeeLimitedTabs</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="com.hackathon.api.ErrorHandlingAPITest" class="method navigator-link" hash-for-method="requestWithInvalidToken_shouldReturn401">requestWithInvalidToken_shouldReturn401</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="com.hackathon.api.ErrorHandlingAPITest" class="method navigator-link" hash-for-method="requestWithoutToken_shouldReturn401">requestWithoutToken_shouldReturn401</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="com.hackathon.ui.ReviewerWorkflowTest" class="method navigator-link" hash-for-method="reviewerCanCreateAndViewWorkflow">reviewerCanCreateAndViewWorkflow</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="com.hackathon.ui.ReportsTest" class="method navigator-link" hash-for-method="reviewerCanExportOnlyWorkflows">reviewerCanExportOnlyWorkflows</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="com.hackathon.ui.ReviewerDashboardTest" class="method navigator-link" hash-for-method="reviewerShouldSeeLimitedTabs">reviewerShouldSeeLimitedTabs</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="com.hackathon.ui.ViewerWorkflowTest" class="method navigator-link" hash-for-method="viewerCanOnlyViewWorkflows">viewerCanOnlyViewWorkflows</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="com.hackathon.api.WorkflowAPITest" class="method navigator-link" hash-for-method="viewerCanOnlyViewWorkflows">viewerCanOnlyViewWorkflows</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="com.hackathon.ui.ReportsTest" class="method navigator-link" hash-for-method="viewerCannotExportAnything">viewerCannotExportAnything</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="com.hackathon.ui.ViewerDashboardTest" class="method navigator-link" hash-for-method="viewerShouldSeeOnlyWorkflowTab">viewerShouldSeeOnlyWorkflowTab</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-Suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-Suite" class="panel Suite">
+          <div class="suite-Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">com.hackathon.api.ErrorHandlingAPITest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="createWorkflowWithMalformedJson_shouldReturn400">
+                  </a> <!-- createWorkflowWithMalformedJson_shouldReturn400 -->
+                  <span class="method-name">createWorkflowWithMalformedJson_shouldReturn400</span>
+                  <div class="stack-trace">java.lang.AssertionError: Expected 400 Bad Request expected [400] but found [500]
+	at com.hackathon.api.ErrorHandlingAPITest.createWorkflowWithMalformedJson_shouldReturn400(ErrorHandlingAPITest.java:49)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 31 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="viewerTryingToCreateWorkflow_shouldReturn403">
+                  </a> <!-- viewerTryingToCreateWorkflow_shouldReturn403 -->
+                  <span class="method-name">viewerTryingToCreateWorkflow_shouldReturn403</span>
+                  <div class="stack-trace">java.lang.AssertionError: Expected 403 Forbidden or 401 Unauthorized expected [true] but found [false]
+	at com.hackathon.api.ErrorHandlingAPITest.viewerTryingToCreateWorkflow_shouldReturn403(ErrorHandlingAPITest.java:68)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 28 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-failed -->
+          <div class="suite-Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">com.hackathon.api.WorkflowApprovalAPITest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="adminCanApproveWorkflow">
+                  </a> <!-- adminCanApproveWorkflow -->
+                  <span class="method-name">adminCanApproveWorkflow</span>
+                  <div class="stack-trace">java.lang.AssertionError: expected [200] but found [500]
+	at com.hackathon.api.WorkflowApprovalAPITest.adminCanApproveWorkflow(WorkflowApprovalAPITest.java:45)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 32 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="invalidWorkflowIdShouldReturn404">
+                  </a> <!-- invalidWorkflowIdShouldReturn404 -->
+                  <span class="method-name">invalidWorkflowIdShouldReturn404</span>
+                  <div class="stack-trace">java.lang.AssertionError: expected [404] but found [500]
+	at com.hackathon.api.WorkflowApprovalAPITest.invalidWorkflowIdShouldReturn404(WorkflowApprovalAPITest.java:92)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 32 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="managerCanRejectWorkflow">
+                  </a> <!-- managerCanRejectWorkflow -->
+                  <span class="method-name">managerCanRejectWorkflow</span>
+                  <div class="stack-trace">java.lang.AssertionError: expected [200] but found [500]
+	at com.hackathon.api.WorkflowApprovalAPITest.managerCanRejectWorkflow(WorkflowApprovalAPITest.java:57)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 32 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="reviewerCannotApproveWorkflow">
+                  </a> <!-- reviewerCannotApproveWorkflow -->
+                  <span class="method-name">reviewerCannotApproveWorkflow</span>
+                  <div class="stack-trace">java.lang.AssertionError: expected [true] but found [false]
+	at com.hackathon.api.WorkflowApprovalAPITest.reviewerCannotApproveWorkflow(WorkflowApprovalAPITest.java:69)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 29 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="viewerCannotRejectWorkflow">
+                  </a> <!-- viewerCannotRejectWorkflow -->
+                  <span class="method-name">viewerCannotRejectWorkflow</span>
+                  <div class="stack-trace">java.lang.AssertionError: expected [true] but found [false]
+	at com.hackathon.api.WorkflowApprovalAPITest.viewerCannotRejectWorkflow(WorkflowApprovalAPITest.java:81)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 29 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-failed -->
+          <div class="suite-Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">com.hackathon.api.WorkflowAPITest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="callInvalidEndpoint_shouldReturn404">
+                  </a> <!-- callInvalidEndpoint_shouldReturn404 -->
+                  <span class="method-name">callInvalidEndpoint_shouldReturn404</span>
+                  <div class="stack-trace">java.lang.AssertionError: 1 expectation failed.
+Expected status code &lt;404&gt; but was &lt;500&gt;.
+
+	at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:108)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:512)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.groovy:696)
+	at io.restassured.internal.ResponseSpecificationImpl.this$2$validateResponseIfRequired(ResponseSpecificationImpl.groovy)
+	at org.codehaus.groovy.runtime.callsite.PlainObjectMetaMethodSite.doInvoke(PlainObjectMetaMethodSite.java:43)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite$PogoCachedMethodSiteNoUnwrapNoCoerce.invoke(PogoMetaMethodSite.java:198)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite.callCurrent(PogoMetaMethodSite.java:62)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:135)
+	at io.restassured.specification.ResponseSpecification$statusCode$0.callCurrent(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:143)
+	at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:89)
+	at com.hackathon.api.WorkflowAPITest.callInvalidEndpoint_shouldReturn404(WorkflowAPITest.java:135)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 31 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="createWorkflowWithMissingFields_shouldReturn400">
+                  </a> <!-- createWorkflowWithMissingFields_shouldReturn400 -->
+                  <span class="method-name">createWorkflowWithMissingFields_shouldReturn400</span>
+                  <div class="stack-trace">java.lang.AssertionError: expected [400] but found [200]
+	at com.hackathon.api.WorkflowAPITest.createWorkflowWithMissingFields_shouldReturn400(WorkflowAPITest.java:113)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 32 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="createWorkflow_withInvalidToken_shouldReturn401">
+                  </a> <!-- createWorkflow_withInvalidToken_shouldReturn401 -->
+                  <span class="method-name">createWorkflow_withInvalidToken_shouldReturn401</span>
+                  <div class="stack-trace">java.lang.AssertionError: 1 expectation failed.
+Expected status code &lt;401&gt; but was &lt;403&gt;.
+
+	at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:108)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:512)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.groovy:696)
+	at io.restassured.internal.ResponseSpecificationImpl.this$2$validateResponseIfRequired(ResponseSpecificationImpl.groovy)
+	at org.codehaus.groovy.runtime.callsite.PlainObjectMetaMethodSite.doInvoke(PlainObjectMetaMethodSite.java:43)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite$PogoCachedMethodSiteNoUnwrapNoCoerce.invoke(PogoMetaMethodSite.java:198)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite.callCurrent(PogoMetaMethodSite.java:62)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:135)
+	at io.restassured.specification.ResponseSpecification$statusCode$0.callCurrent(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:143)
+	at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:89)
+	at com.hackathon.api.WorkflowAPITest.createWorkflow_withInvalidToken_shouldReturn401(WorkflowAPITest.java:56)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 31 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="createWorkflow_withMalformedPayload_shouldReturn400">
+                  </a> <!-- createWorkflow_withMalformedPayload_shouldReturn400 -->
+                  <span class="method-name">createWorkflow_withMalformedPayload_shouldReturn400</span>
+                  <div class="stack-trace">java.lang.AssertionError: 1 expectation failed.
+Expected status code &lt;400&gt; but was &lt;500&gt;.
+
+	at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:108)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:512)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.groovy:696)
+	at io.restassured.internal.ResponseSpecificationImpl.this$2$validateResponseIfRequired(ResponseSpecificationImpl.groovy)
+	at org.codehaus.groovy.runtime.callsite.PlainObjectMetaMethodSite.doInvoke(PlainObjectMetaMethodSite.java:43)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite$PogoCachedMethodSiteNoUnwrapNoCoerce.invoke(PogoMetaMethodSite.java:198)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite.callCurrent(PogoMetaMethodSite.java:62)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:135)
+	at io.restassured.specification.ResponseSpecification$statusCode$0.callCurrent(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:143)
+	at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:89)
+	at com.hackathon.api.WorkflowAPITest.createWorkflow_withMalformedPayload_shouldReturn400(WorkflowAPITest.java:150)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 31 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="createWorkflow_withXSSPayload_shouldBeSanitizedOrRejected">
+                  </a> <!-- createWorkflow_withXSSPayload_shouldBeSanitizedOrRejected -->
+                  <span class="method-name">createWorkflow_withXSSPayload_shouldBeSanitizedOrRejected</span>
+                  <div class="stack-trace">java.lang.AssertionError: 1 expectation failed.
+Expected status code (is &lt;400&gt; or is &lt;201&gt;) but was &lt;200&gt;.
+
+	at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:108)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:512)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.groovy:696)
+	at io.restassured.internal.ResponseSpecificationImpl.this$2$validateResponseIfRequired(ResponseSpecificationImpl.groovy)
+	at org.codehaus.groovy.runtime.callsite.PlainObjectMetaMethodSite.doInvoke(PlainObjectMetaMethodSite.java:43)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite$PogoCachedMethodSiteNoUnwrapNoCoerce.invoke(PogoMetaMethodSite.java:198)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite.callCurrent(PogoMetaMethodSite.java:62)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:135)
+	at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:84)
+	at com.hackathon.api.WorkflowAPITest.createWorkflow_withXSSPayload_shouldBeSanitizedOrRejected(WorkflowAPITest.java:210)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 31 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="getWorkflows_withoutAuthHeader_shouldReturn401">
+                  </a> <!-- getWorkflows_withoutAuthHeader_shouldReturn401 -->
+                  <span class="method-name">getWorkflows_withoutAuthHeader_shouldReturn401</span>
+                  <div class="stack-trace">java.lang.AssertionError: 1 expectation failed.
+Expected status code &lt;401&gt; but was &lt;403&gt;.
+
+	at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:108)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:512)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.groovy:696)
+	at io.restassured.internal.ResponseSpecificationImpl.this$2$validateResponseIfRequired(ResponseSpecificationImpl.groovy)
+	at org.codehaus.groovy.runtime.callsite.PlainObjectMetaMethodSite.doInvoke(PlainObjectMetaMethodSite.java:43)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite$PogoCachedMethodSiteNoUnwrapNoCoerce.invoke(PogoMetaMethodSite.java:198)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite.callCurrent(PogoMetaMethodSite.java:62)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:135)
+	at io.restassured.specification.ResponseSpecification$statusCode$0.callCurrent(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:143)
+	at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:89)
+	at com.hackathon.api.WorkflowAPITest.getWorkflows_withoutAuthHeader_shouldReturn401(WorkflowAPITest.java:122)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 31 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="reviewerCannotApproveWithoutPermission">
+                  </a> <!-- reviewerCannotApproveWithoutPermission -->
+                  <span class="method-name">reviewerCannotApproveWithoutPermission</span>
+                  <div class="stack-trace">java.lang.AssertionError: Expected 403 Forbidden or 401 Unauthorized expected [true] but found [false]
+	at com.hackathon.api.WorkflowAPITest.reviewerCannotApproveWithoutPermission(WorkflowAPITest.java:98)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 28 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="viewerCannotCreateWorkflow_shouldReturn403">
+                  </a> <!-- viewerCannotCreateWorkflow_shouldReturn403 -->
+                  <span class="method-name">viewerCannotCreateWorkflow_shouldReturn403</span>
+                  <div class="stack-trace">java.lang.AssertionError: 1 expectation failed.
+Expected status code &lt;403&gt; but was &lt;200&gt;.
+
+	at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:108)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:512)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.groovy:696)
+	at io.restassured.internal.ResponseSpecificationImpl.this$2$validateResponseIfRequired(ResponseSpecificationImpl.groovy)
+	at org.codehaus.groovy.runtime.callsite.PlainObjectMetaMethodSite.doInvoke(PlainObjectMetaMethodSite.java:43)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite$PogoCachedMethodSiteNoUnwrapNoCoerce.invoke(PogoMetaMethodSite.java:198)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite.callCurrent(PogoMetaMethodSite.java:62)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:135)
+	at io.restassured.specification.ResponseSpecification$statusCode$0.callCurrent(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:143)
+	at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:89)
+	at com.hackathon.api.WorkflowAPITest.viewerCannotCreateWorkflow_shouldReturn403(WorkflowAPITest.java:170)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 31 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-failed -->
+          <div class="suite-Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">com.hackathon.api.AuthAPITest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="callInvalidEndpoint_shouldReturn404">
+                  </a> <!-- callInvalidEndpoint_shouldReturn404 -->
+                  <span class="method-name">callInvalidEndpoint_shouldReturn404</span>
+                  <div class="stack-trace">java.lang.AssertionError: 1 expectation failed.
+Expected status code &lt;404&gt; but was &lt;500&gt;.
+
+	at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:108)
+	at org.codehaus.groovy.runtime.callsite.CallSiteArray.defaultCallConstructor(CallSiteArray.java:57)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:263)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:512)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+	at org.codehaus.groovy.runtime.callsite.CallSiteArray.defaultCall(CallSiteArray.java:45)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.call(AbstractCallSite.java:125)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.call(AbstractCallSite.java:139)
+	at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.groovy:696)
+	at io.restassured.internal.ResponseSpecificationImpl.this$2$validateResponseIfRequired(ResponseSpecificationImpl.groovy)
+	at org.codehaus.groovy.runtime.callsite.PlainObjectMetaMethodSite.doInvoke(PlainObjectMetaMethodSite.java:43)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite$PogoCachedMethodSiteNoUnwrapNoCoerce.invoke(PogoMetaMethodSite.java:198)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite.callCurrent(PogoMetaMethodSite.java:62)
+	at org.codehaus.groovy.runtime.callsite.CallSiteArray.defaultCallCurrent(CallSiteArray.java:49)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:171)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:135)
+	at io.restassured.specification.ResponseSpecification$statusCode$0.callCurrent(Unknown Source)
+	at org.codehaus.groovy.runtime.callsite.CallSiteArray.defaultCallCurrent(CallSiteArray.java:49)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:171)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:143)
+	at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:89)
+	at com.hackathon.api.AuthAPITest.callInvalidEndpoint_shouldReturn404(AuthAPITest.java:108)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 31 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="createWorkflow_withInvalidToken_shouldReturn401">
+                  </a> <!-- createWorkflow_withInvalidToken_shouldReturn401 -->
+                  <span class="method-name">createWorkflow_withInvalidToken_shouldReturn401</span>
+                  <div class="stack-trace">java.lang.AssertionError: 1 expectation failed.
+Expected status code &lt;401&gt; but was &lt;403&gt;.
+
+	at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:108)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:512)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.groovy:696)
+	at io.restassured.internal.ResponseSpecificationImpl.this$2$validateResponseIfRequired(ResponseSpecificationImpl.groovy)
+	at org.codehaus.groovy.runtime.callsite.PlainObjectMetaMethodSite.doInvoke(PlainObjectMetaMethodSite.java:43)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite$PogoCachedMethodSiteNoUnwrapNoCoerce.invoke(PogoMetaMethodSite.java:198)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite.callCurrent(PogoMetaMethodSite.java:62)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:135)
+	at io.restassured.specification.ResponseSpecification$statusCode$0.callCurrent(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:143)
+	at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:89)
+	at com.hackathon.api.AuthAPITest.createWorkflow_withInvalidToken_shouldReturn401(AuthAPITest.java:62)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 31 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="createWorkflow_withMalformedPayload_shouldReturn400">
+                  </a> <!-- createWorkflow_withMalformedPayload_shouldReturn400 -->
+                  <span class="method-name">createWorkflow_withMalformedPayload_shouldReturn400</span>
+                  <div class="stack-trace">java.lang.AssertionError: 1 expectation failed.
+Expected status code &lt;400&gt; but was &lt;500&gt;.
+
+	at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:108)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:512)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.groovy:696)
+	at io.restassured.internal.ResponseSpecificationImpl.this$2$validateResponseIfRequired(ResponseSpecificationImpl.groovy)
+	at org.codehaus.groovy.runtime.callsite.PlainObjectMetaMethodSite.doInvoke(PlainObjectMetaMethodSite.java:43)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite$PogoCachedMethodSiteNoUnwrapNoCoerce.invoke(PogoMetaMethodSite.java:198)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite.callCurrent(PogoMetaMethodSite.java:62)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:135)
+	at io.restassured.specification.ResponseSpecification$statusCode$0.callCurrent(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:143)
+	at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:89)
+	at com.hackathon.api.AuthAPITest.createWorkflow_withMalformedPayload_shouldReturn400(AuthAPITest.java:123)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 31 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="getWorkflows_withoutAuthHeader_shouldReturn401">
+                  </a> <!-- getWorkflows_withoutAuthHeader_shouldReturn401 -->
+                  <span class="method-name">getWorkflows_withoutAuthHeader_shouldReturn401</span>
+                  <div class="stack-trace">java.lang.AssertionError: 1 expectation failed.
+Expected status code &lt;401&gt; but was &lt;403&gt;.
+
+	at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:108)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:512)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.groovy:696)
+	at io.restassured.internal.ResponseSpecificationImpl.this$2$validateResponseIfRequired(ResponseSpecificationImpl.groovy)
+	at org.codehaus.groovy.runtime.callsite.PlainObjectMetaMethodSite.doInvoke(PlainObjectMetaMethodSite.java:43)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite$PogoCachedMethodSiteNoUnwrapNoCoerce.invoke(PogoMetaMethodSite.java:198)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite.callCurrent(PogoMetaMethodSite.java:62)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:135)
+	at io.restassured.specification.ResponseSpecification$statusCode$0.callCurrent(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:143)
+	at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:89)
+	at com.hackathon.api.AuthAPITest.getWorkflows_withoutAuthHeader_shouldReturn401(AuthAPITest.java:96)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 31 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="loginWithInvalidCredentials_shouldReturn401">
+                  </a> <!-- loginWithInvalidCredentials_shouldReturn401 -->
+                  <span class="method-name">loginWithInvalidCredentials_shouldReturn401</span>
+                  <div class="stack-trace">java.lang.AssertionError: 1 expectation failed.
+Expected status code &lt;401&gt; but was &lt;400&gt;.
+
+	at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:108)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:512)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.groovy:696)
+	at io.restassured.internal.ResponseSpecificationImpl.this$2$validateResponseIfRequired(ResponseSpecificationImpl.groovy)
+	at org.codehaus.groovy.runtime.callsite.PlainObjectMetaMethodSite.doInvoke(PlainObjectMetaMethodSite.java:43)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite$PogoCachedMethodSiteNoUnwrapNoCoerce.invoke(PogoMetaMethodSite.java:198)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite.callCurrent(PogoMetaMethodSite.java:62)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:135)
+	at io.restassured.specification.ResponseSpecification$statusCode$0.callCurrent(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:143)
+	at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:89)
+	at com.hackathon.api.AuthAPITest.loginWithInvalidCredentials_shouldReturn401(AuthAPITest.java:136)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 31 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-failed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.hackathon.ui.AdminUserTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="adminCanCreateEditAndDeleteUser">
+                  </a> <!-- adminCanCreateEditAndDeleteUser -->
+                  <span class="method-name">adminCanCreateEditAndDeleteUser</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.hackathon.api.ErrorHandlingAPITest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="requestWithInvalidToken_shouldReturn401">
+                  </a> <!-- requestWithInvalidToken_shouldReturn401 -->
+                  <span class="method-name">requestWithInvalidToken_shouldReturn401</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="requestWithoutToken_shouldReturn401">
+                  </a> <!-- requestWithoutToken_shouldReturn401 -->
+                  <span class="method-name">requestWithoutToken_shouldReturn401</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.hackathon.ui.ManagerWorkflowTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="managerCanCreateAndViewWorkflow">
+                  </a> <!-- managerCanCreateAndViewWorkflow -->
+                  <span class="method-name">managerCanCreateAndViewWorkflow</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.hackathon.ui.AdminWorkflowTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="adminCanCreateAndViewWorkflow">
+                  </a> <!-- adminCanCreateAndViewWorkflow -->
+                  <span class="method-name">adminCanCreateAndViewWorkflow</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.hackathon.ui.AdminDashboardTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="adminShouldSeeAllTabs">
+                  </a> <!-- adminShouldSeeAllTabs -->
+                  <span class="method-name">adminShouldSeeAllTabs</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.hackathon.ui.ReviewerDashboardTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="reviewerShouldSeeLimitedTabs">
+                  </a> <!-- reviewerShouldSeeLimitedTabs -->
+                  <span class="method-name">reviewerShouldSeeLimitedTabs</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.hackathon.ui.SettingsTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="adminCanToggleThemeAndNotifications">
+                  </a> <!-- adminCanToggleThemeAndNotifications -->
+                  <span class="method-name">adminCanToggleThemeAndNotifications</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="adminCanUpdatePassword">
+                  </a> <!-- adminCanUpdatePassword -->
+                  <span class="method-name">adminCanUpdatePassword</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.hackathon.ui.ViewerDashboardTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="viewerShouldSeeOnlyWorkflowTab">
+                  </a> <!-- viewerShouldSeeOnlyWorkflowTab -->
+                  <span class="method-name">viewerShouldSeeOnlyWorkflowTab</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.hackathon.ui.ReviewerWorkflowTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="reviewerCanCreateAndViewWorkflow">
+                  </a> <!-- reviewerCanCreateAndViewWorkflow -->
+                  <span class="method-name">reviewerCanCreateAndViewWorkflow</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.hackathon.ui.LoginTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="loginAsAdmin_shouldRedirectToDashboard">
+                  </a> <!-- loginAsAdmin_shouldRedirectToDashboard -->
+                  <span class="method-name">loginAsAdmin_shouldRedirectToDashboard</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.hackathon.ui.ViewerWorkflowTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="viewerCanOnlyViewWorkflows">
+                  </a> <!-- viewerCanOnlyViewWorkflows -->
+                  <span class="method-name">viewerCanOnlyViewWorkflows</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.hackathon.ui.ReportsTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="adminCanExportUsersAndWorkflows">
+                  </a> <!-- adminCanExportUsersAndWorkflows -->
+                  <span class="method-name">adminCanExportUsersAndWorkflows</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="managerCanExportUsersAndWorkflows">
+                  </a> <!-- managerCanExportUsersAndWorkflows -->
+                  <span class="method-name">managerCanExportUsersAndWorkflows</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="reviewerCanExportOnlyWorkflows">
+                  </a> <!-- reviewerCanExportOnlyWorkflows -->
+                  <span class="method-name">reviewerCanExportOnlyWorkflows</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="viewerCannotExportAnything">
+                  </a> <!-- viewerCannotExportAnything -->
+                  <span class="method-name">viewerCannotExportAnything</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.hackathon.api.WorkflowAPITest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="adminCanCreateWorkflow">
+                  </a> <!-- adminCanCreateWorkflow -->
+                  <span class="method-name">adminCanCreateWorkflow</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="createWorkflow_withSQLInjection_shouldReturn400OrSanitize">
+                  </a> <!-- createWorkflow_withSQLInjection_shouldReturn400OrSanitize -->
+                  <span class="method-name">createWorkflow_withSQLInjection_shouldReturn400OrSanitize</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="createWorkflowsFromJson_shouldReturn200">
+                  </a> <!-- createWorkflowsFromJson_shouldReturn200 -->
+                  <span class="method-name">createWorkflowsFromJson_shouldReturn200</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="viewerCanOnlyViewWorkflows">
+                  </a> <!-- viewerCanOnlyViewWorkflows -->
+                  <span class="method-name">viewerCanOnlyViewWorkflows</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.hackathon.ui.ManagerDashboardTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="managerShouldSeeLimitedTabs">
+                  </a> <!-- managerShouldSeeLimitedTabs -->
+                  <span class="method-name">managerShouldSeeLimitedTabs</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.hackathon.api.AuthAPITest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="loginWithInvalidPassword_shouldReturn401">
+                  </a> <!-- loginWithInvalidPassword_shouldReturn401 -->
+                  <span class="method-name">loginWithInvalidPassword_shouldReturn401</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="loginWithMissingCredentials_shouldReturn400">
+                  </a> <!-- loginWithMissingCredentials_shouldReturn400 -->
+                  <span class="method-name">loginWithMissingCredentials_shouldReturn400</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="loginWithMissingFields_shouldReturn400">
+                  </a> <!-- loginWithMissingFields_shouldReturn400 -->
+                  <span class="method-name">loginWithMissingFields_shouldReturn400</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="loginWithValidCredentials_shouldReturnToken(viewer@example.com, viewer123)">
+                  </a> <!-- loginWithValidCredentials_shouldReturnToken(viewer@example.com, viewer123) -->
+                  <span class="method-name">loginWithValidCredentials_shouldReturnToken</span>
+                  <span class="parameters">(viewer@example.com,viewer123)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="loginWithValidCredentials_shouldReturnToken(reviewer@example.com, reviewer123)">
+                  </a> <!-- loginWithValidCredentials_shouldReturnToken(reviewer@example.com, reviewer123) -->
+                  <span class="method-name">loginWithValidCredentials_shouldReturnToken</span>
+                  <span class="parameters">(reviewer@example.com,reviewer123)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="loginWithValidCredentials_shouldReturnToken(manager@example.com, manager123)">
+                  </a> <!-- loginWithValidCredentials_shouldReturnToken(manager@example.com, manager123) -->
+                  <span class="method-name">loginWithValidCredentials_shouldReturnToken</span>
+                  <span class="parameters">(manager@example.com,manager123)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="loginWithValidCredentials_shouldReturnToken(admin@example.com, admin123)">
+                  </a> <!-- loginWithValidCredentials_shouldReturnToken(admin@example.com, admin123) -->
+                  <span class="method-name">loginWithValidCredentials_shouldReturnToken</span>
+                  <span class="parameters">(admin@example.com,admin123)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+        </div> <!-- panel Suite -->
+        <div panel-name="test-xml-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">C:\Automation_File\Myworkplace\SeleniumWebdriver\Hackathon2\testng.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;Suite&quot;&gt;
+  &lt;listeners&gt;
+    &lt;listener class-name=&quot;com.hackathon.listeners.ExtentTestListener&quot;/&gt;
+  &lt;/listeners&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Test&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.hackathon.ui.AdminDashboardTest&quot;/&gt;
+      &lt;class name=&quot;com.hackathon.ui.ManagerDashboardTest&quot;/&gt;
+      &lt;class name=&quot;com.hackathon.ui.ManagerWorkflowTest&quot;/&gt;
+      &lt;class name=&quot;com.hackathon.ui.ReportsTest&quot;/&gt;
+      &lt;class name=&quot;com.hackathon.ui.AdminUserTest&quot;/&gt;
+      &lt;class name=&quot;com.hackathon.ui.AdminWorkflowTest&quot;/&gt;
+      &lt;class name=&quot;com.hackathon.ui.ReviewerWorkflowTest&quot;/&gt;
+      &lt;class name=&quot;com.hackathon.ui.LoginTest&quot;/&gt;
+      &lt;class name=&quot;com.hackathon.ui.ReviewerDashboardTest&quot;/&gt;
+      &lt;class name=&quot;com.hackathon.api.AuthAPITest&quot;/&gt;
+      &lt;class name=&quot;com.hackathon.api.WorkflowAPITest&quot;/&gt;
+      &lt;class name=&quot;com.hackathon.api.WorkflowApprovalAPITest&quot;/&gt;
+      &lt;class name=&quot;com.hackathon.ui.BaseTest&quot;/&gt;
+      &lt;class name=&quot;com.hackathon.ui.ViewerWorkflowTest&quot;/&gt;
+      &lt;class name=&quot;com.hackathon.api.ErrorHandlingAPITest&quot;/&gt;
+      &lt;class name=&quot;com.hackathon.ui.ViewerDashboardTest&quot;/&gt;
+      &lt;class name=&quot;com.hackathon.ui.SettingsTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Test --&gt;
+&lt;/suite&gt; &lt;!-- Suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">Test (17 classes)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="test-group">
+              <span class="test-group-name">api</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">adminCanApproveWorkflow</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">adminCanCreateWorkflow</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">callInvalidEndpoint_shouldReturn404</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">createWorkflowWithMalformedJson_shouldReturn400</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">createWorkflowWithMissingFields_shouldReturn400</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">createWorkflow_withInvalidToken_shouldReturn401</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">createWorkflow_withMalformedPayload_shouldReturn400</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">createWorkflowsFromJson_shouldReturn200</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">getWorkflows_withoutAuthHeader_shouldReturn401</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">invalidWorkflowIdShouldReturn404</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">loginWithInvalidPassword_shouldReturn401</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">loginWithMissingFields_shouldReturn400</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">loginWithValidCredentials_shouldReturnToken</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">managerCanRejectWorkflow</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">requestWithInvalidToken_shouldReturn401</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">requestWithoutToken_shouldReturn401</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">reviewerCannotApproveWithoutPermission</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">reviewerCannotApproveWorkflow</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">viewerCanOnlyViewWorkflows</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">viewerCannotRejectWorkflow</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">viewerTryingToCreateWorkflow_shouldReturn403</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">security</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">createWorkflow_withSQLInjection_shouldReturn400OrSanitize</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">createWorkflow_withXSSPayload_shouldBeSanitizedOrRejected</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">loginWithInvalidCredentials_shouldReturn401</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">loginWithMissingCredentials_shouldReturn400</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">viewerCannotCreateWorkflow_shouldReturn403</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">ui</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">adminCanCreateAndViewWorkflow</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">adminCanCreateEditAndDeleteUser</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">adminCanExportUsersAndWorkflows</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">adminCanToggleThemeAndNotifications</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">adminCanUpdatePassword</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">adminShouldSeeAllTabs</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">loginAsAdmin_shouldRedirectToDashboard</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">managerCanCreateAndViewWorkflow</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">managerCanExportUsersAndWorkflows</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">managerShouldSeeLimitedTabs</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">reviewerCanCreateAndViewWorkflow</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">reviewerCanExportOnlyWorkflows</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">reviewerShouldSeeLimitedTabs</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">viewerCanOnlyViewWorkflows</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">viewerCannotExportAnything</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">viewerShouldSeeOnlyWorkflowTab</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_Suite');
+function tableData_Suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(49);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'viewerShouldSeeOnlyWorkflowTab')
+data.setCell(0, 2, 'com.hackathon.ui.ViewerDashboardTest')
+data.setCell(0, 3, 35949);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'reviewerShouldSeeLimitedTabs')
+data.setCell(1, 2, 'com.hackathon.ui.ReviewerDashboardTest')
+data.setCell(1, 3, 25831);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'managerShouldSeeLimitedTabs')
+data.setCell(2, 2, 'com.hackathon.ui.ManagerDashboardTest')
+data.setCell(2, 3, 15627);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'adminCanCreateEditAndDeleteUser')
+data.setCell(3, 2, 'com.hackathon.ui.AdminUserTest')
+data.setCell(3, 3, 12680);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'adminCanCreateAndViewWorkflow')
+data.setCell(4, 2, 'com.hackathon.ui.AdminWorkflowTest')
+data.setCell(4, 3, 10029);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'reviewerCanCreateAndViewWorkflow')
+data.setCell(5, 2, 'com.hackathon.ui.ReviewerWorkflowTest')
+data.setCell(5, 3, 9842);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'managerCanCreateAndViewWorkflow')
+data.setCell(6, 2, 'com.hackathon.ui.ManagerWorkflowTest')
+data.setCell(6, 3, 9617);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'adminCanUpdatePassword')
+data.setCell(7, 2, 'com.hackathon.ui.SettingsTest')
+data.setCell(7, 3, 8184);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'adminCanToggleThemeAndNotifications')
+data.setCell(8, 2, 'com.hackathon.ui.SettingsTest')
+data.setCell(8, 3, 7739);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'viewerCanOnlyViewWorkflows')
+data.setCell(9, 2, 'com.hackathon.ui.ViewerWorkflowTest')
+data.setCell(9, 3, 7249);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'adminCanExportUsersAndWorkflows')
+data.setCell(10, 2, 'com.hackathon.ui.ReportsTest')
+data.setCell(10, 3, 7193);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'managerCanExportUsersAndWorkflows')
+data.setCell(11, 2, 'com.hackathon.ui.ReportsTest')
+data.setCell(11, 3, 7166);
+data.setCell(12, 0, 12)
+data.setCell(12, 1, 'reviewerCanExportOnlyWorkflows')
+data.setCell(12, 2, 'com.hackathon.ui.ReportsTest')
+data.setCell(12, 3, 6870);
+data.setCell(13, 0, 13)
+data.setCell(13, 1, 'adminShouldSeeAllTabs')
+data.setCell(13, 2, 'com.hackathon.ui.AdminDashboardTest')
+data.setCell(13, 3, 5596);
+data.setCell(14, 0, 14)
+data.setCell(14, 1, 'viewerCannotExportAnything')
+data.setCell(14, 2, 'com.hackathon.ui.ReportsTest')
+data.setCell(14, 3, 4424);
+data.setCell(15, 0, 15)
+data.setCell(15, 1, 'loginAsAdmin_shouldRedirectToDashboard')
+data.setCell(15, 2, 'com.hackathon.ui.LoginTest')
+data.setCell(15, 3, 4371);
+data.setCell(16, 0, 16)
+data.setCell(16, 1, 'callInvalidEndpoint_shouldReturn404')
+data.setCell(16, 2, 'com.hackathon.api.AuthAPITest')
+data.setCell(16, 3, 4331);
+data.setCell(17, 0, 17)
+data.setCell(17, 1, 'createWorkflowsFromJson_shouldReturn200')
+data.setCell(17, 2, 'com.hackathon.api.WorkflowAPITest')
+data.setCell(17, 3, 2575);
+data.setCell(18, 0, 18)
+data.setCell(18, 1, 'adminCanApproveWorkflow')
+data.setCell(18, 2, 'com.hackathon.api.WorkflowApprovalAPITest')
+data.setCell(18, 3, 2217);
+data.setCell(19, 0, 19)
+data.setCell(19, 1, 'reviewerCannotApproveWorkflow')
+data.setCell(19, 2, 'com.hackathon.api.WorkflowApprovalAPITest')
+data.setCell(19, 3, 2169);
+data.setCell(20, 0, 20)
+data.setCell(20, 1, 'managerCanRejectWorkflow')
+data.setCell(20, 2, 'com.hackathon.api.WorkflowApprovalAPITest')
+data.setCell(20, 3, 2146);
+data.setCell(21, 0, 21)
+data.setCell(21, 1, 'viewerCannotRejectWorkflow')
+data.setCell(21, 2, 'com.hackathon.api.WorkflowApprovalAPITest')
+data.setCell(21, 3, 2136);
+data.setCell(22, 0, 22)
+data.setCell(22, 1, 'loginWithValidCredentials_shouldReturnToken')
+data.setCell(22, 2, 'com.hackathon.api.AuthAPITest')
+data.setCell(22, 3, 1593);
+data.setCell(23, 0, 23)
+data.setCell(23, 1, 'createWorkflow_withXSSPayload_shouldBeSanitizedOrRejected')
+data.setCell(23, 2, 'com.hackathon.api.WorkflowAPITest')
+data.setCell(23, 3, 1133);
+data.setCell(24, 0, 24)
+data.setCell(24, 1, 'createWorkflowWithMissingFields_shouldReturn400')
+data.setCell(24, 2, 'com.hackathon.api.WorkflowAPITest')
+data.setCell(24, 3, 1127);
+data.setCell(25, 0, 25)
+data.setCell(25, 1, 'reviewerCannotApproveWithoutPermission')
+data.setCell(25, 2, 'com.hackathon.api.WorkflowAPITest')
+data.setCell(25, 3, 1123);
+data.setCell(26, 0, 26)
+data.setCell(26, 1, 'createWorkflow_withMalformedPayload_shouldReturn400')
+data.setCell(26, 2, 'com.hackathon.api.AuthAPITest')
+data.setCell(26, 3, 1109);
+data.setCell(27, 0, 27)
+data.setCell(27, 1, 'adminCanCreateWorkflow')
+data.setCell(27, 2, 'com.hackathon.api.WorkflowAPITest')
+data.setCell(27, 3, 1104);
+data.setCell(28, 0, 28)
+data.setCell(28, 1, 'viewerCannotCreateWorkflow_shouldReturn403')
+data.setCell(28, 2, 'com.hackathon.api.WorkflowAPITest')
+data.setCell(28, 3, 1104);
+data.setCell(29, 0, 29)
+data.setCell(29, 1, 'viewerCanOnlyViewWorkflows')
+data.setCell(29, 2, 'com.hackathon.api.WorkflowAPITest')
+data.setCell(29, 3, 1096);
+data.setCell(30, 0, 30)
+data.setCell(30, 1, 'createWorkflow_withSQLInjection_shouldReturn400OrSanitize')
+data.setCell(30, 2, 'com.hackathon.api.WorkflowAPITest')
+data.setCell(30, 3, 1093);
+data.setCell(31, 0, 31)
+data.setCell(31, 1, 'callInvalidEndpoint_shouldReturn404')
+data.setCell(31, 2, 'com.hackathon.api.WorkflowAPITest')
+data.setCell(31, 3, 1090);
+data.setCell(32, 0, 32)
+data.setCell(32, 1, 'viewerTryingToCreateWorkflow_shouldReturn403')
+data.setCell(32, 2, 'com.hackathon.api.ErrorHandlingAPITest')
+data.setCell(32, 3, 1082);
+data.setCell(33, 0, 33)
+data.setCell(33, 1, 'createWorkflow_withMalformedPayload_shouldReturn400')
+data.setCell(33, 2, 'com.hackathon.api.WorkflowAPITest')
+data.setCell(33, 3, 1065);
+data.setCell(34, 0, 34)
+data.setCell(34, 1, 'invalidWorkflowIdShouldReturn404')
+data.setCell(34, 2, 'com.hackathon.api.WorkflowApprovalAPITest')
+data.setCell(34, 3, 1064);
+data.setCell(35, 0, 35)
+data.setCell(35, 1, 'createWorkflowWithMalformedJson_shouldReturn400')
+data.setCell(35, 2, 'com.hackathon.api.ErrorHandlingAPITest')
+data.setCell(35, 3, 1060);
+data.setCell(36, 0, 36)
+data.setCell(36, 1, 'loginWithValidCredentials_shouldReturnToken')
+data.setCell(36, 2, 'com.hackathon.api.AuthAPITest')
+data.setCell(36, 3, 617);
+data.setCell(37, 0, 37)
+data.setCell(37, 1, 'loginWithValidCredentials_shouldReturnToken')
+data.setCell(37, 2, 'com.hackathon.api.AuthAPITest')
+data.setCell(37, 3, 588);
+data.setCell(38, 0, 38)
+data.setCell(38, 1, 'loginWithValidCredentials_shouldReturnToken')
+data.setCell(38, 2, 'com.hackathon.api.AuthAPITest')
+data.setCell(38, 3, 583);
+data.setCell(39, 0, 39)
+data.setCell(39, 1, 'loginWithInvalidPassword_shouldReturn401')
+data.setCell(39, 2, 'com.hackathon.api.AuthAPITest')
+data.setCell(39, 3, 566);
+data.setCell(40, 0, 40)
+data.setCell(40, 1, 'createWorkflow_withInvalidToken_shouldReturn401')
+data.setCell(40, 2, 'com.hackathon.api.AuthAPITest')
+data.setCell(40, 3, 560);
+data.setCell(41, 0, 41)
+data.setCell(41, 1, 'loginWithInvalidCredentials_shouldReturn401')
+data.setCell(41, 2, 'com.hackathon.api.AuthAPITest')
+data.setCell(41, 3, 498);
+data.setCell(42, 0, 42)
+data.setCell(42, 1, 'loginWithMissingFields_shouldReturn400')
+data.setCell(42, 2, 'com.hackathon.api.AuthAPITest')
+data.setCell(42, 3, 494);
+data.setCell(43, 0, 43)
+data.setCell(43, 1, 'getWorkflows_withoutAuthHeader_shouldReturn401')
+data.setCell(43, 2, 'com.hackathon.api.AuthAPITest')
+data.setCell(43, 3, 486);
+data.setCell(44, 0, 44)
+data.setCell(44, 1, 'createWorkflow_withInvalidToken_shouldReturn401')
+data.setCell(44, 2, 'com.hackathon.api.WorkflowAPITest')
+data.setCell(44, 3, 476);
+data.setCell(45, 0, 45)
+data.setCell(45, 1, 'requestWithInvalidToken_shouldReturn401')
+data.setCell(45, 2, 'com.hackathon.api.ErrorHandlingAPITest')
+data.setCell(45, 3, 474);
+data.setCell(46, 0, 46)
+data.setCell(46, 1, 'loginWithMissingCredentials_shouldReturn400')
+data.setCell(46, 2, 'com.hackathon.api.AuthAPITest')
+data.setCell(46, 3, 474);
+data.setCell(47, 0, 47)
+data.setCell(47, 1, 'requestWithoutToken_shouldReturn401')
+data.setCell(47, 2, 'com.hackathon.api.ErrorHandlingAPITest')
+data.setCell(47, 3, 471);
+data.setCell(48, 0, 48)
+data.setCell(48, 1, 'getWorkflows_withoutAuthHeader_shouldReturn401')
+data.setCell(48, 2, 'com.hackathon.api.WorkflowAPITest')
+data.setCell(48, 3, 468);
+window.suiteTableData['Suite']= { tableData: data, tableDiv: 'times-div-Suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 3 minutes</span>
+              <div id="times-div-Suite">
+              </div> <!-- times-div-Suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">0 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.hackathon.ui.AdminDashboardTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.hackathon.ui.AdminDashboardTest.adminShouldSeeAllTabs(), org.testng.TestRunner@267e0...)</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">adminShouldSeeAllTabs</span>
+                <span class="method-start">4091 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">9697 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.hackathon.ui.ManagerDashboardTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.hackathon.ui.ManagerDashboardTest.managerShouldSeeLimitedTabs(), org.testng.TestRunn...)</span>
+                <span class="method-start">10183 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">managerShouldSeeLimitedTabs</span>
+                <span class="method-start">12496 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">28125 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.hackathon.ui.ManagerWorkflowTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.hackathon.ui.ManagerWorkflowTest.managerCanCreateAndViewWorkflow(), org.testng.TestR...)</span>
+                <span class="method-start">28658 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">managerCanCreateAndViewWorkflow</span>
+                <span class="method-start">31108 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">40732 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.hackathon.ui.ReportsTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.hackathon.ui.ReportsTest.adminCanExportUsersAndWorkflows(), org.testng.TestRunner@26...)</span>
+                <span class="method-start">41486 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">adminCanExportUsersAndWorkflows</span>
+                <span class="method-start">43878 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">51075 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.hackathon.ui.ReportsTest.managerCanExportUsersAndWorkflows(), org.testng.TestRunner@...)</span>
+                <span class="method-start">51700 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">managerCanExportUsersAndWorkflows</span>
+                <span class="method-start">54235 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">61405 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.hackathon.ui.ReportsTest.reviewerCanExportOnlyWorkflows(), org.testng.TestRunner@267...)</span>
+                <span class="method-start">61985 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">reviewerCanExportOnlyWorkflows</span>
+                <span class="method-start">64800 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">71673 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.hackathon.ui.ReportsTest.viewerCannotExportAnything(), org.testng.TestRunner@267e0ca...)</span>
+                <span class="method-start">72407 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">viewerCannotExportAnything</span>
+                <span class="method-start">74733 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">79161 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.hackathon.ui.AdminUserTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.hackathon.ui.AdminUserTest.adminCanCreateEditAndDeleteUser(), org.testng.TestRunner@...)</span>
+                <span class="method-start">79604 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">adminCanCreateEditAndDeleteUser</span>
+                <span class="method-start">82155 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">94841 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.hackathon.ui.AdminWorkflowTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.hackathon.ui.AdminWorkflowTest.adminCanCreateAndViewWorkflow(), org.testng.TestRunne...)</span>
+                <span class="method-start">95279 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">adminCanCreateAndViewWorkflow</span>
+                <span class="method-start">97569 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">107602 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.hackathon.ui.ReviewerWorkflowTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.hackathon.ui.ReviewerWorkflowTest.reviewerCanCreateAndViewWorkflow(), org.testng.Tes...)</span>
+                <span class="method-start">108167 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">reviewerCanCreateAndViewWorkflow</span>
+                <span class="method-start">110471 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">120316 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.hackathon.ui.LoginTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.hackathon.ui.LoginTest.loginAsAdmin_shouldRedirectToDashboard(), org.testng.TestRunn...)</span>
+                <span class="method-start">121007 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">loginAsAdmin_shouldRedirectToDashboard</span>
+                <span class="method-start">123247 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">127621 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.hackathon.ui.ReviewerDashboardTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.hackathon.ui.ReviewerDashboardTest.reviewerShouldSeeLimitedTabs(), org.testng.TestRu...)</span>
+                <span class="method-start">128058 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">reviewerShouldSeeLimitedTabs</span>
+                <span class="method-start">130339 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">156171 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.hackathon.api.AuthAPITest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setup</span>
+                <span class="method-start">156675 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">callInvalidEndpoint_shouldReturn404</span>
+                <span class="method-start">157556 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">createWorkflow_withInvalidToken_shouldReturn401</span>
+                <span class="method-start">161960 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">createWorkflow_withMalformedPayload_shouldReturn400</span>
+                <span class="method-start">162525 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">getWorkflows_withoutAuthHeader_shouldReturn401</span>
+                <span class="method-start">163639 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">loginWithInvalidCredentials_shouldReturn401</span>
+                <span class="method-start">164129 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">loginWithInvalidPassword_shouldReturn401</span>
+                <span class="method-start">164634 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">loginWithMissingCredentials_shouldReturn400</span>
+                <span class="method-start">165202 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">loginWithMissingFields_shouldReturn400</span>
+                <span class="method-start">165678 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">loginWithValidCredentials_shouldReturnToken(admin@example.com, admin123)</span>
+                <span class="method-start">166180 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">loginWithValidCredentials_shouldReturnToken(manager@example.com, manager123)</span>
+                <span class="method-start">167776 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">loginWithValidCredentials_shouldReturnToken(reviewer@example.com, reviewer123)</span>
+                <span class="method-start">168395 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">loginWithValidCredentials_shouldReturnToken(viewer@example.com, viewer123)</span>
+                <span class="method-start">168985 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.hackathon.api.WorkflowAPITest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setup</span>
+                <span class="method-start">169570 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">adminCanCreateWorkflow</span>
+                <span class="method-start">169572 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">callInvalidEndpoint_shouldReturn404</span>
+                <span class="method-start">170679 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">createWorkflowWithMissingFields_shouldReturn400</span>
+                <span class="method-start">171773 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">createWorkflow_withInvalidToken_shouldReturn401</span>
+                <span class="method-start">172905 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">createWorkflow_withMalformedPayload_shouldReturn400</span>
+                <span class="method-start">173385 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">createWorkflow_withSQLInjection_shouldReturn400OrSanitize</span>
+                <span class="method-start">174454 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">createWorkflow_withXSSPayload_shouldBeSanitizedOrRejected</span>
+                <span class="method-start">175550 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">createWorkflowsFromJson_shouldReturn200</span>
+                <span class="method-start">176687 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">getWorkflows_withoutAuthHeader_shouldReturn401</span>
+                <span class="method-start">179265 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">reviewerCannotApproveWithoutPermission</span>
+                <span class="method-start">179738 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">viewerCanOnlyViewWorkflows</span>
+                <span class="method-start">180865 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">viewerCannotCreateWorkflow_shouldReturn403</span>
+                <span class="method-start">181963 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.hackathon.api.WorkflowApprovalAPITest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setup</span>
+                <span class="method-start">183071 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">adminCanApproveWorkflow</span>
+                <span class="method-start">183072 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">invalidWorkflowIdShouldReturn404</span>
+                <span class="method-start">185292 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">managerCanRejectWorkflow</span>
+                <span class="method-start">186359 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">reviewerCannotApproveWorkflow</span>
+                <span class="method-start">188509 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">viewerCannotRejectWorkflow</span>
+                <span class="method-start">190681 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.hackathon.ui.ViewerWorkflowTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.hackathon.ui.ViewerWorkflowTest.viewerCanOnlyViewWorkflows(), org.testng.TestRunner@...)</span>
+                <span class="method-start">192821 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">viewerCanOnlyViewWorkflows</span>
+                <span class="method-start">195376 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">202630 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.hackathon.api.ErrorHandlingAPITest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setup</span>
+                <span class="method-start">203558 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">createWorkflowWithMalformedJson_shouldReturn400</span>
+                <span class="method-start">203560 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">requestWithInvalidToken_shouldReturn401</span>
+                <span class="method-start">204625 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">requestWithoutToken_shouldReturn401</span>
+                <span class="method-start">205101 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">viewerTryingToCreateWorkflow_shouldReturn403</span>
+                <span class="method-start">205574 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.hackathon.ui.ViewerDashboardTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.hackathon.ui.ViewerDashboardTest.viewerShouldSeeOnlyWorkflowTab(), org.testng.TestRu...)</span>
+                <span class="method-start">206661 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">viewerShouldSeeOnlyWorkflowTab</span>
+                <span class="method-start">209050 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">245001 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.hackathon.ui.SettingsTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.hackathon.ui.SettingsTest.adminCanToggleThemeAndNotifications(), org.testng.TestRunn...)</span>
+                <span class="method-start">245464 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">adminCanToggleThemeAndNotifications</span>
+                <span class="method-start">247994 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">255735 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.hackathon.ui.SettingsTest.adminCanUpdatePassword(), org.testng.TestRunner@267e0ca0, ...)</span>
+                <span class="method-start">256362 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">adminCanUpdatePassword</span>
+                <span class="method-start">258574 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">266761 ms</span>
+              </div> <!-- configuration-method after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>
